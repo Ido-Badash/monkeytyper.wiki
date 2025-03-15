@@ -1,8 +1,8 @@
 Welcome to the monkeytyper wiki!
 
 # Notes:
-"-" = not done\n
-"*" = done
+1. "-" = not done
+2. "*" = done
 
 # Things to do:
 - Add try and exept blocks to the `HtmlHandle` class.
