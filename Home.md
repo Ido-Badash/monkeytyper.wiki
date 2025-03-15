@@ -1,7 +1,7 @@
 Welcome to the monkeytyper wiki!
 
 # Notes:
-"-" = not done
+"-" = not done\n
 "*" = done
 
 # Things to do:
